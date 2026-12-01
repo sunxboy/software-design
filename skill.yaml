@@ -1,0 +1,5 @@
+name: software-design-philosophy-ousterhout
+title: "软件设计的哲学 — Ousterhout：复杂性、深模块与设计判断"
+description: "Apply John Ousterhout's A Philosophy of Software Design (2nd edition) to review code, design interfaces and refactor software. Use whenever the user asks to review a design or code, judge whether a module is deep or shallow, reduce complexity, split or combine classes and methods, hide information, handle exceptions, write comments or choose names, design twice, keep a codebase consistent and readable, improve performance, or decide what matters most in a design."
+category: "Work and knowledge"
+include_in_prompt: false
